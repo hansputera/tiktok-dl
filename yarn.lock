@@ -3246,12 +3246,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lucide-react@npm:^0.542.0":
-  version: 0.542.0
-  resolution: "lucide-react@npm:0.542.0"
+"lucide-react@npm:^0.577.0":
+  version: 0.577.0
+  resolution: "lucide-react@npm:0.577.0"
   peerDependencies:
     react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
-  checksum: 10/33a846d66ecf02332a75b4120f65cb5f7c025edf1591b11105392f81c20028674f6d0ef48152b2ff0700f2805d656b93abf7a308bba49abb6a801d4b87949319
+  checksum: 10/dcc834b83ff2b3fca4898672ead3ac3f6316c4c391a4ccfc94e5fdd4a08e834ab2d80de7503e3bc9f6fce8333d446c7263cfb5f6f4fc54b5f7569c4e53340e47
   languageName: node
   linkType: hard
 
@@ -4611,7 +4611,7 @@ __metadata:
     eslint-config-next: "npm:15.5.29"
     ioredis: "npm:^5.7.0"
     ky: "npm:^1.9.1"
-    lucide-react: "npm:^0.542.0"
+    lucide-react: "npm:^0.577.0"
     next: "npm:15.5.29"
     react: "npm:19.1.10"
     react-dom: "npm:19.1.10"
