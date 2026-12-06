@@ -3695,11 +3695,15 @@ __metadata:
   linkType: hard
 
 "react-hook-form@npm:^7.62.0":
-  version: 7.62.0
-  resolution: "react-hook-form@npm:7.62.0"
+  version: 7.93.0
+  resolution: "react-hook-form@npm:7.93.0"
   peerDependencies:
+    "@types/react": "*"
     react: ^16.8.0 || ^17 || ^18 || ^19
-  checksum: 10/092dcf0317ed3e314b124ed9df3f3494cf3447326078cd857f6fdc47aad0504e466ab2fb593bbb8e79c247b8772159f83aebe54a7e5799926b00d7e401d127a6
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+  checksum: 10/323bdebbda67e8c447632a71c3ed12c6213274d15548087bcc86830aa878e34290655f906f726a12bbd4b708c6d0afd90ec773883bd7a943ac1e99c582a26fe0
   languageName: node
   linkType: hard
 
